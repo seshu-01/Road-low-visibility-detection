@@ -1,0 +1,15 @@
+# Ignore training and inference outputs
+runs/
+
+# Ignore large model weights
+*.pt
+
+# Ignore video files
+*.mp4
+
+# Ignore the dataset (it's better to host this on Google Drive/Kaggle)
+dataset/
+
+# Python cache
+__pycache__/
+.ipynb_checkpoints/
